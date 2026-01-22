@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<odoo>
+    <menuitem
+        id="Hospital_menu_root"
+        name="Hospital Management"
+        sequence="10"/>
+    
+    <menuitem
+        id="Hospital_menu_operation"
+        name="Operation"
+        parent = "Hospital_menu_root"
+        sequence="10"/>
+
+</odoo>
